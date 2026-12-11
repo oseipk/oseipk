@@ -8,7 +8,7 @@
 
 I build production-ready machine learning and agentic systems that turn business data into decisions. My work sits at the intersection of data science, software engineering, and business strategy—taking projects from raw data extraction through feature engineering, model development, deployment, monitoring, and visualization.
 
-> *"Great machine learning is not just about building models—it is about building reliable systems that create measurable business value."*
+> *"Great machine learning is not just about building models - it is about building reliable systems that create measurable business value."*
 
 ---
 
